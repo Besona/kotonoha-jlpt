@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-22T15:18:13.686081+00:00",
+  "totalWords": 7171,
+  "counts": {
+    "N5": 621,
+    "N4": 596,
+    "N3": 1604,
+    "N2": 1658,
+    "N1": 2692
+  },
+  "stats": {
+    "withPitch": 6557,
+    "withBilingualExample": 7171,
+    "withAnyExample": 7171,
+    "withFalseFriend": 98,
+    "withPair": 346,
+    "withAffix": 207,
+    "withJukujikun": 140,
+    "kanjiIndexed": 1994,
+    "kanjiWithPhoneticHint": 1153
+  }
+}

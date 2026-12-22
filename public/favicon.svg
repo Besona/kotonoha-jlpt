@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="108" height="108" rx="20" fill="none" stroke="#D8CEBC" stroke-width="2"/>
+  <circle cx="92" cy="36" r="14" fill="#B9412C" opacity="0.9"/>
+  <text x="58" y="84" text-anchor="middle" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', serif" font-size="64" font-weight="600" fill="#231F1B">言</text>
+  <text x="92" y="40.5" text-anchor="middle" font-family="'Noto Serif JP', serif" font-size="13" font-weight="600" fill="#F7F3EA">葉</text>
+</svg>
